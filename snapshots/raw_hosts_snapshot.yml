@@ -1,5 +1,6 @@
 snapshots:
   - name: scd_raw_hosts
+    description: "Snapshot to capture changes in the raw hosts data. This will allow us to track changes to host information over time, such as name changes, profile updates, etc."
     relation: source('guest_sentiment_lunar_impact_analytics', 'hosts')
     config:
       unique_key: id

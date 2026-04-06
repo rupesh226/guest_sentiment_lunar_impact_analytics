@@ -1,5 +1,6 @@
 snapshots:
   - name: scd_raw_listings
+    description: "Snapshot to capture changes in the raw listings data. This will allow us to track changes to listing information over time, such as price changes, availability updates, etc."
     relation: source('guest_sentiment_lunar_impact_analytics', 'listings')
     config:
       unique_key: id
