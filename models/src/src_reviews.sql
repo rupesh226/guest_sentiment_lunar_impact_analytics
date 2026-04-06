@@ -2,7 +2,7 @@ WITH raw_reviews AS (
     SELECT
         *
     FROM
-        AIRBNB.RAW.RAW_REVIEWS
+        {{ source('guest_sentiment_lunar_impact_analytics', 'reviews')  }}
 )
 SELECT
     listing_id,
